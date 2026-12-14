@@ -1,0 +1,13 @@
+---
+title: Canonical names for GraphQL Analytics API fields and nodes
+description: Canonical GraphQL names replace legacy names that use inconsistent capitalization or omit units.
+date: 2026-12-14
+---
+
+The GraphQL Analytics API provides canonical names for fields and nodes that use inconsistent capitalization, unclear terminology, or values without unit suffixes.
+
+Legacy names remain available as deprecated compatibility aliases. Queries that use legacy names return non-fatal warnings in `extensions.warnings`. The warnings identify each deprecated name and its canonical replacement.
+
+For example, use `clientIp` instead of `clientIP`.
+
+Update integrations to use the canonical names. To identify deprecated names and their replacements, refer to [Migrate deprecated GraphQL names](/analytics/graphql-api/migration-guides/deprecated-graphql-names/).
